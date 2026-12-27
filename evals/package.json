@@ -1,0 +1,1 @@
+{"name":"twiggy-evals","private":true,"type":"module","scripts":{"eval":"tsx run-evals.ts"},"dependencies":{"tsx":"^4.19.4"},"devDependencies":{"@types/node":"^22.15.21"}}

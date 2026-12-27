@@ -1,0 +1,17 @@
+{
+  "name": "twiggy-genie",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": ">=22.12.0" },
+  "workspaces": ["frontend", "backend", "mcp-server", "evals"],
+  "scripts": {
+    "dev": "concurrently -n backend,mcp,frontend -c blue,magenta,green \"npm run dev -w backend\" \"npm run dev -w mcp-server\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w backend && npm run build -w mcp-server && npm run build -w frontend",
+    "test": "npm run test -w backend",
+    "db:seed": "npm run db:seed -w backend",
+    "eval": "npm run eval -w evals"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

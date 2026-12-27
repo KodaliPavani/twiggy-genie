@@ -1,0 +1,6 @@
+{
+  "name":"twiggy-mcp-server","private":true,"version":"1.0.0","type":"module",
+  "scripts":{"dev":"tsx watch src/index.ts","build":"tsc","start":"node dist/index.js"},
+  "dependencies":{"@modelcontextprotocol/sdk":"^1.12.1","express":"^5.1.0","dotenv":"^16.5.0","zod":"^4.6.7"},
+  "devDependencies":{"tsx":"^4.19.4","typescript":"^5.8.3","@types/express":"^5.0.1","@types/node":"^22.15.21"}
+}
